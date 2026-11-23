@@ -3,6 +3,10 @@
 This is a continuation note, not a second tracker. Read
 [START-HERE.md](../START-HERE.md) and canonical records before acting.
 
+## Google Business Intern, 2027 | November 23, 2026
+
+[R013](../tracker/jobs/R013.md) tracks the Google Careers posting Mohammed supplied. The [application packet](../applications/r013-google-business-intern-2027/) records posting ID 132296786214560454. The [one-page résumé](../applications/r013-google-business-intern-2027/resume.pdf) passed content, hyperlink, text-extraction and visual checks. Posting-specific fit is provisional, pending verification of the full description and eligibility requirements. The tracker records the job as saved and the résumé as prepared.
+
 ## HUMAIN FDE team | November 20, 2026
 
 [R012](../tracker/jobs/R012.md) has a reviewed [cover letter](../applications/r012-humain-forward-deployed-engineering/letters/cover-letter.md) and one-page PDF. Prepared as a team-level expression of interest. Hiring status is unverified. Tracker and packet checks passed.

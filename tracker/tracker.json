@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-11-23",
   "settings": {
     "timezone": "America/Los_Angeles",
     "contact_followup_days": 5,
@@ -2074,6 +2074,101 @@
             "letters_path": {
               "before": null,
               "after": "applications/r012-humain-forward-deployed-engineering/letters"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source_id": null,
+      "role": "Business Intern, 2027 (English)",
+      "about_role": null,
+      "posted_on": null,
+      "deadline": null,
+      "company": "Google",
+      "ai_notes": null,
+      "apply_by": null,
+      "job_link": "https://www.google.com/about/careers/applications/jobs/results/132296786214560454-business-intern-2027-english",
+      "interview_on": null,
+      "nice_to_haves": null,
+      "keywords": null,
+      "must_haves": null,
+      "applied_on": null,
+      "updated_on": "2026-11-23",
+      "team": null,
+      "letters_path": null,
+      "last_contact": null,
+      "interview_process": null,
+      "work_mode": null,
+      "pay": null,
+      "priority": null,
+      "resume_path": "applications/r013-google-business-intern-2027/resume.pdf",
+      "packet_path": "applications/r013-google-business-intern-2027",
+      "start_date": null,
+      "contact": null,
+      "location": null,
+      "req_id": "132296786214560454",
+      "added_on": "2026-11-23",
+      "strongest_proof": null,
+      "prep_plan": null,
+      "job_type": "Internship",
+      "log": null,
+      "gaps": null,
+      "id": "R013",
+      "status": "Saved",
+      "networking": "Not started",
+      "fit": null,
+      "resume_done": true,
+      "proof_done": false,
+      "research_done": false,
+      "bank_bullet_ids": [],
+      "review_notes": [],
+      "events": [
+        {
+          "id": "R013-E001",
+          "type": "note",
+          "occurred_on": "2026-11-23",
+          "recorded_on": "2026-11-23",
+          "confirmed_by": "tool",
+          "note": "Mohammed supplied the Google Careers posting and requested a tailored résumé."
+        },
+        {
+          "id": "R013-E002",
+          "type": "tracker_update",
+          "occurred_on": "2026-11-23",
+          "recorded_on": "2026-11-23",
+          "confirmed_by": "tool",
+          "note": "Linked the Business Intern packet and recorded the requisition ID from the supplied Google Careers URL.",
+          "changes": {
+            "packet_path": {
+              "before": null,
+              "after": "applications/r013-google-business-intern-2027"
+            },
+            "req_id": {
+              "before": null,
+              "after": "132296786214560454"
+            },
+            "job_type": {
+              "before": null,
+              "after": "Internship"
+            }
+          }
+        },
+        {
+          "id": "R013-E003",
+          "type": "tracker_update",
+          "occurred_on": "2026-11-23",
+          "recorded_on": "2026-11-23",
+          "confirmed_by": "tool",
+          "note": "Reviewed the one-page résumé, including link targets, text extraction and rendered layout. Posting-level fit is provisional pending verification of the full job description.",
+          "changes": {
+            "resume_path": {
+              "before": null,
+              "after": "applications/r013-google-business-intern-2027/resume.pdf"
+            },
+            "resume_done": {
+              "before": false,
+              "after": true
             }
           }
         }
