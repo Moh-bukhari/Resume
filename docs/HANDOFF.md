@@ -3,6 +3,21 @@
 This is a continuation note, not a second tracker. Read
 [START-HERE.md](../START-HERE.md) and canonical records before acting.
 
+## Fact update | December 8, 2026
+
+Mohammed's 2026-12-07 corrections are in the bank and the living templates:
+expected graduation is December 2027, the AynX title is Founder (the verb is
+Founded), and internship applications use work authorization Yes and
+sponsorship No. Glasses Solver, Workbench, and the five-agent pipeline are
+in the bank (SRC21, SRC22). `python3 scripts/check_bank.py` passed: 17
+entries, 82 bullets, Markdown and CSV synchronized. `main.tex` and
+`templates/resume-base.tex` were rebuilt to one-page A4 PDFs
+(`Mohammed_Bukhari_Resume.pdf`, `templates/resume-base.pdf`) with no
+overfull boxes. Submitted packets under `applications/`, `tracker/`, and
+the historical `retell-*` / `mercor-*` sources were left unchanged. This
+update is prepared for origin/main. Check the remote commit before claiming
+publication.
+
 ## Google Business Intern, 2027 | November 23, 2026
 
 [R013](../tracker/jobs/R013.md) tracks the Google Careers posting Mohammed supplied. The [application packet](../applications/r013-google-business-intern-2027/) records posting ID 132296786214560454. The [one-page résumé](../applications/r013-google-business-intern-2027/resume.pdf) passed content, hyperlink, text-extraction and visual checks. Posting-specific fit is provisional, pending verification of the full description and eligibility requirements. The tracker records the job as saved and the résumé as prepared.
