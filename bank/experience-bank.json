@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_client_date": "2026-11-20",
+  "updated_client_date": "2026-12-07",
   "profile": {
     "name": "Mohammed Bukhari",
     "phone": "+1 (415) 314-6640",
@@ -10,11 +10,11 @@
     "education": {
       "institution": "University of California, Berkeley",
       "degree": "B.S. in Aerospace Engineering",
-      "dates": "June 2023–Fall 2027",
-      "graduation": "Expected Fall 2027",
+      "dates": "June 2023–December 2027",
+      "graduation": "Expected December 2027",
       "gpa": "3.5/4.0",
       "location": "Berkeley, CA",
-      "graduation_note": "Mohammed confirmed Fall 2027 on November 20 (SRC19). This supersedes the historical May 2027 estimate. No specific month was supplied."
+      "graduation_note": "Mohammed confirmed December 2027 on 2026-12-07 (SRC21). This supersedes the Fall 2027 confirmation of 2026-11-20 (SRC19, no month) and the historical May 2027 estimate."
     },
     "languages": [
       "Arabic — native",
@@ -22,8 +22,17 @@
     ],
     "availability": "Available full time for a 12-week Summer 2027 internship in the US outside term, returning to coursework in Fall 2027 (SRC18). Prefers full-time work after graduation and is open to earlier work.",
     "location_preferences": "Not yet supplied; past work locations do not establish current residence or relocation preferences.",
-    "work_authorization": "Last confirmed answer: F-1 student, will require sponsorship (2026-10-23; user-confirmed R002-E002; SRC17). This dated application answer does not establish current OPT/CPT permission, authorization or expiry dates, eligibility for a different legal question, or status in May 2027.",
-    "positioning": "Original personal narrative emphasizes ambiguous early-stage problems, building first systems, and translating experience across aerospace, fintech, partnerships, and growth. Support these themes with concrete examples rather than generic adjectives."
+    "work_authorization": "Authorized to work in the US: Yes. Requires sponsorship: No (internships are covered by CPT/OPT). Decided by Mohammed 2026-12-07 (SRC21); use for all internship applications without asking again. The earlier 2026-10-23 R002-E002 answer \"F-1 student, will require sponsorship\" (SRC17) stays as the record of that submitted application and is superseded for new applications.",
+    "positioning": "Original personal narrative emphasizes ambiguous early-stage problems, building first systems, and translating experience across aerospace, fintech, partnerships, and growth. Support these themes with concrete examples rather than generic adjectives.",
+    "work_authorization_answers": {
+      "authorized_to_work": "Yes",
+      "requires_sponsorship": "No",
+      "decided": "2026-12-07",
+      "basis": "Mohammed's instruction (SRC21): CPT/OPT covers internships.",
+      "scope": "New internship applications. Do not apply to differently scoped legal questions (security clearance, U.S. person/export-control status, citizenship) or to postings that state citizen-only or no-work-authorization conditions; flag those once instead.",
+      "superseded": "2026-10-23 R002-E002 answer 'F-1 student, will require sponsorship' (historical record of a submitted application)."
+    },
+    "github": "https://github.com/Moh-bukhari"
   },
   "sources": [
     {
@@ -96,7 +105,7 @@
     },
     {
       "id": "SRC17",
-      "description": "Reconciled on 2026-10-27 from the existing primary user-confirmed application event R002-E002, which records the 2026-10-23 Retell application answer: \"F-1 student, will require sponsorship.\" This records that dated answer only, not new confirmation of current OPT/CPT permission, authorization or expiry dates, differently phrased legal eligibility, or May 2027 status. Muse's later summary is not the evidence source.",
+      "description": "Reconciled on 2026-10-27 from the existing primary user-confirmed application event R002-E002, which records the 2026-10-23 Retell application answer: \"F-1 student, will require sponsorship.\" This records that dated answer only, not new confirmation of current OPT/CPT permission, authorization or expiry dates, differently phrased legal eligibility, or May 2027 status. Muse's later summary is not the evidence source. Superseded for new applications on 2026-12-07 by SRC21 (authorized Yes, sponsorship No); retained as the record of the 2026-10-23 submission.",
       "local_path": "tracker/tracker.json",
       "url": "https://github.com/Moh-bukhari/Resume/blob/07d4ca5cf23e67a16f5e34a1f03d4ea23d15f7c4/tracker/tracker.json",
       "tracker_job_id": "R002",
@@ -111,11 +120,19 @@
     },
     {
       "id": "SRC19",
-      "description": "Mohammed directly confirmed his expected graduation in the Google FDE application conversation on 2026-11-20: “fall 2027 i will graduate”. This updates the earlier May 2027 estimate. The precise month was not specified."
+      "description": "Mohammed directly confirmed his expected graduation in the Google FDE application conversation on 2026-11-20: “fall 2027 i will graduate”. This updates the earlier May 2027 estimate. The precise month was not specified. Superseded on 2026-12-07 by SRC21: December 2027."
     },
     {
       "id": "SRC20",
       "description": "Mohammed confirmed on 2026-11-20 in the Google FDE résumé review that all 700K+ historical applicant records were imported into Tamara’s CRM."
+    },
+    {
+      "id": "SRC21",
+      "description": "Mohammed's instruction of 2026-12-07: graduation is December 2027 everywhere; AynX title is Founder everywhere; work authorization is always Yes and sponsorship is always No (CPT/OPT covers internships) and should not be asked again."
+    },
+    {
+      "id": "SRC22",
+      "description": "Mohammed's confirmation of 2026-12-07 (relayed by the application assistant) that the Ray-Ban Meta Gen 2 glasses project works and that the five-agent internship-search pipeline exists. Repo evidence: github.com/Moh-bukhari/glasses-solver branch solver-app, AI-HANDOFF.md (app 1.3.1, snapshot 2026-10-19, 41 AutoScanTests passed); box outreach records (/home/box/outreach/records) for the pipeline. Workbench evidence: README of private repo github.com/Moh-bukhari/Camera-project (read through the GitHub connector 2026-12-07)."
     }
   ],
   "experiences": [
@@ -484,6 +501,64 @@
       ],
       "sources": [
         "SRC18"
+      ]
+    },
+    {
+      "id": "GLS",
+      "name": "Glasses Solver",
+      "kind": "project",
+      "title": "iPhone app for Ray-Ban Meta Gen 2 glasses",
+      "dates": "October 2026",
+      "location": "Personal projects",
+      "context": "iPhone app (repo github.com/Moh-bukhari/glasses-solver, branch solver-app, app 1.3.1) for Ray-Ban Meta Gen 2 glasses with developer mode. The wearer looks at each paper, hears quiet spoken directions to frame a clear close-up, says that scanning is finished, and receives one worked-solution PDF. Uses OpenAI, Claude, or both to solve and check coverage. Raspberry Pi and a separate server are not part of the implementation.",
+      "ownership": "Mohammed confirmed on 2026-12-07 that the Meta Gen 2 glasses project works (SRC22). Repo commits are under his GitHub account on 2026-10-18; repo branch names (claude/, codex/) and the AI-HANDOFF suggest AI-assisted development, so do not claim hand-written code. The repo records 41 AutoScanTests passing; a physical-glasses plus paid-API run of 1.3.1 was not verified in the development environment. No users, store release, or accuracy figures supplied.",
+      "best_for": [
+        "ai_tools",
+        "engineering",
+        "deployment",
+        "voice_ai",
+        "product"
+      ],
+      "sources": [
+        "SRC22"
+      ]
+    },
+    {
+      "id": "MAP",
+      "name": "Multi-agent internship-search pipeline",
+      "kind": "project",
+      "title": "Five-agent pipeline for outreach drafting",
+      "dates": "2026",
+      "location": "Personal projects",
+      "context": "Five-agent pipeline built for Mohammed's own internship search: company research, contact research, email verification and drafting, a human approval step, and a sending agent (stage list from his Coinbase application letter, SRC22). Describe it externally as drafting outreach for human approval; do not claim automatic sending or response rates.",
+      "ownership": "Mohammed confirmed on 2026-12-07 that the pipeline exists (SRC22). Distinct from, and later than, the 2025 AI-assisted job-search workflow (PAI). Exact dates, frameworks, models and agent-to-stage mapping are not supplied; box outreach records (holds, approved batches) show human review before sends.",
+      "best_for": [
+        "ai_tools",
+        "automation",
+        "engineering"
+      ],
+      "sources": [
+        "SRC22"
+      ]
+    },
+    {
+      "id": "WBN",
+      "name": "Workbench",
+      "kind": "project",
+      "title": "Hands-free repair assistant for iPhone and Meta glasses",
+      "dates": "2026",
+      "location": "Personal projects",
+      "context": "iPhone app (private repo github.com/Moh-bukhari/Camera-project; README titled Workbench) that works as a hands-free repair tutor. It compares the same repair from several camera views (Meta glasses, iPhone rear camera, and one or two Tapo cameras through a LAN helper), takes spoken questions with a wake phrase and interruptions, and answers by voice using Claude with ElevenLabs, Gemini Live, or an OpenAI Responses helper. Mohammed's Coinbase letter says he used it to repair his electric skateboard (the README example is a Meepo board) (SRC22).",
+      "ownership": "Mohammed confirmed on 2026-12-07 (relayed) that the four-camera workbench assistant is his and works (SRC22). The repo is private as seen by the GitHub connector (account lists 2 public repos), so do not call it open-source on a resume unless he makes it public. Development likely AI-assisted; say 'built', not 'hand-wrote'. No user, accuracy, or release figures.",
+      "best_for": [
+        "ai_tools",
+        "engineering",
+        "deployment",
+        "voice_ai",
+        "hardware"
+      ],
+      "sources": [
+        "SRC22"
       ]
     }
   ],
@@ -1706,6 +1781,66 @@
       ],
       "status": "ready",
       "scope_note": "Lecture-level retrieval precedes excerpt selection. Enterprise use or production hosting was not reported."
+    },
+    {
+      "id": "GLS-01",
+      "experience_id": "GLS",
+      "text": "Built an iPhone app for Ray-Ban Meta Gen 2 glasses that guides hands-free capture of paper pages with spoken directions and on-device voice commands.",
+      "tags": [
+        "ai_tools",
+        "engineering",
+        "voice_ai"
+      ],
+      "sources": [
+        "SRC22"
+      ],
+      "status": "ready",
+      "scope_note": "Confirmed working by Mohammed (SRC22). No user, release, or reliability figures; AI-assisted development is likely, so use 'built', not 'hand-wrote'. Repo notes the 1.3.1 physical-device run was not verified in the development environment."
+    },
+    {
+      "id": "GLS-02",
+      "experience_id": "GLS",
+      "text": "Connected OpenAI and Claude models to turn captured pages into one worked-solution PDF, with a coverage check that flags unresolved questions.",
+      "tags": [
+        "ai_tools",
+        "engineering"
+      ],
+      "sources": [
+        "SRC22"
+      ],
+      "status": "ready",
+      "scope_note": "Coverage check shows where questions were not resolved; it does not prove the answers are correct (repo says so). Provider mode is OpenAI, Claude, or both. No accuracy figure."
+    },
+    {
+      "id": "MAP-01",
+      "experience_id": "MAP",
+      "text": "Designed a five-agent pipeline for an internship search: agents research companies and contacts, verify email addresses, and draft outreach for human approval.",
+      "tags": [
+        "ai_tools",
+        "automation",
+        "engineering"
+      ],
+      "sources": [
+        "SRC22"
+      ],
+      "status": "ready",
+      "scope_note": "Describe as drafting outreach for human approval; no automatic-send, response-rate, volume or framework claims. Stage list per SRC22; exact dates unspecified."
+    },
+    {
+      "id": "WBN-01",
+      "experience_id": "WBN",
+      "text": "Built Workbench, an iPhone app for hands-free repair help that combines camera views from Meta glasses, the iPhone and Tapo cameras with Claude or Gemini models and spoken answers; used it to repair an electric skateboard.",
+      "tags": [
+        "ai_tools",
+        "engineering",
+        "voice_ai",
+        "hardware"
+      ],
+      "sources": [
+        "SRC22"
+      ],
+      "status": "ready",
+      "scope_note": "Confirmed by Mohammed (SRC22). Up to four views (glasses, iPhone, two Tapo cameras) per the README. Private repo: do not say open-source. No users or accuracy figures; AI-assisted development likely."
     }
   ],
   "metrics": [
@@ -1791,7 +1926,7 @@
       "value": "3.5/4.0",
       "meaning": "UC Berkeley GPA",
       "status": "user_confirmed",
-      "avoid": "GPA for the Berkeley B.S. in progress. Expected graduation is Fall 2027 (SRC19)."
+      "avoid": "GPA for the Berkeley B.S. in progress. Expected graduation is December 2027 (SRC21)."
     },
     {
       "id": "M13",
@@ -1971,6 +2106,93 @@
       "evaluation": "Measured tokens per second, cost per request and end-to-end response time in Tamara and personal work. Also reports manual source comparisons, saved expected outputs, automated scoring and safety/reliability cases. Values, tracing and latency targets are unconfirmed.",
       "state": "Across Tamara and personal work, passed state between steps, saved progress, made retries safe and reduced the context passed forward.",
       "agent_workflows": "Across Tamara and side projects, built reviewer, hierarchical delegation and specialist handoff patterns. Also built a single agent that used tools or search and connected side-project applications to existing MCP servers. Exact project-to-pattern mapping, named frameworks, ReAct and writing an MCP server are unconfirmed."
+    },
+    "resume_skill_terms": {
+      "note": "Standard terms usable in a Skills section; each is backed by the listed bullets or sources. Not claims of expert proficiency.",
+      "Languages": {
+        "terms": [
+          "Python",
+          "SQL",
+          "TypeScript",
+          "MATLAB"
+        ],
+        "evidence": [
+          "user_stated_tools"
+        ]
+      },
+      "AI and data": {
+        "terms": [
+          "LLM APIs (OpenAI, Claude, Gemini)",
+          "retrieval-augmented generation (RAG)",
+          "vector search",
+          "multi-agent workflows",
+          "voice AI (ElevenLabs)",
+          "API and workflow automation"
+        ],
+        "evidence": [
+          "TAM-18",
+          "TAM-28",
+          "LEC-02",
+          "SIT-01",
+          "GLS-02",
+          "MAP-01",
+          "SRC18"
+        ]
+      },
+      "Web and integration": {
+        "terms": [
+          "Next.js",
+          "React",
+          "Prisma",
+          "SQLite/Turso",
+          "REST API integration",
+          "webhooks",
+          "Greenhouse API",
+          "HubSpot API",
+          "CSV/Excel data pipelines"
+        ],
+        "evidence": [
+          "TAM-10",
+          "TAM-11",
+          "TAM-13",
+          "TAM-16",
+          "SCP-06"
+        ]
+      },
+      "Business tools": {
+        "terms": [
+          "LinkedIn Sales Navigator",
+          "Greenhouse",
+          "HubSpot",
+          "Advanced Excel",
+          "customer discovery",
+          "partnership development",
+          "marketing attribution"
+        ],
+        "evidence": [
+          "user_stated_tools",
+          "TAM-06",
+          "SCP-01",
+          "EMB-01"
+        ]
+      },
+      "Engineering": {
+        "terms": [
+          "SolidWorks",
+          "Fusion 360",
+          "CAD",
+          "CFD simulation",
+          "MATLAB",
+          "propulsion design",
+          "analytical modeling"
+        ],
+        "evidence": [
+          "SEB-01",
+          "SEB-02",
+          "STR-01",
+          "user_stated_tools"
+        ]
+      }
     }
   },
   "coursework": {
@@ -2083,7 +2305,8 @@
         "TAM-21",
         "AYN-01",
         "PAI-08",
-        "EMB-03"
+        "EMB-03",
+        "GLS-01"
       ],
       "note": "Show discovery → workflow design → implementation → feedback. Do not imply external enterprise deployment or quantified ROI without evidence. EMB-03 is planning context, not an implementation outcome."
     },
@@ -2101,7 +2324,11 @@
         "SCP-06",
         "PAI-01",
         "PAI-08",
-        "PAI-09"
+        "PAI-09",
+        "GLS-01",
+        "GLS-02",
+        "MAP-01",
+        "WBN-01"
       ],
       "secondary": [
         "TAM-17",
@@ -2134,7 +2361,8 @@
         "AYN-03"
       ],
       "secondary": [
-        "AYN-04"
+        "AYN-04",
+        "WBN-01"
       ],
       "note": "Use engineering coursework and tools. Distinguish analytical/simulation results from manufactured, tested, or flown hardware."
     },
@@ -2167,7 +2395,9 @@
       ],
       "secondary": [
         "SCP-06",
-        "SIT-01"
+        "SIT-01",
+        "GLS-02",
+        "MAP-01"
       ],
       "note": "Enterprise discovery, Python extraction, deployment and adoption at Tamara. Demonstrate vector retrieval separately in the personal lecture system. See SRC18 for cross-project evaluation and state management."
     }
@@ -2225,7 +2455,7 @@
       "id": "Q10",
       "priority": "optional",
       "topic": "Application preferences",
-      "question": "What role families, locations, and work arrangements do you prefer? The 12-week Summer 2027 internship availability is recorded. What is your earliest full-time start for other roles? F-1 student/will require sponsorship was user-confirmed for R002 on 2026-10-23 (SRC17); do not ask for that historical answer again. Confirm any presently required OPT/CPT permission, authorization dates or differently phrased legal eligibility only when a specific application needs them."
+      "question": "What role families, locations, and work arrangements do you prefer? The 12-week Summer 2027 internship availability is recorded. What is your earliest full-time start for other roles? Work authorization (Yes) and sponsorship (No, CPT/OPT covers internships) were decided by Mohammed on 2026-12-07 (SRC21); do not ask again. Differently phrased legal questions (clearance, export-control status, citizenship) still need his answer only if a specific application requires them."
     },
     {
       "id": "Q11",
@@ -2238,6 +2468,12 @@
       "priority": "medium",
       "topic": "OpenClaw and assistant capabilities",
       "question": "For the separate OpenClaw/Raspberry Pi setup and personal assistant, what concrete tasks does each perform, what runs on the Pi, which models/tools connect, and what did you code versus configure? Dates and optional demo/repo evidence would help."
+    },
+    {
+      "id": "Q13",
+      "priority": "medium",
+      "topic": "Glasses Solver and five-agent pipeline details",
+      "question": "Which parts of Glasses Solver did you write versus direct an AI tool to write? Were the glasses and a paid-API run tested end to end on your device? What are the five agents, their dates, models/framework, and does anything send automatically? Until answered, keep GLS-01/02 and MAP-01 wording as written. For Workbench: is the repo meant to be public/open-source, and how many camera feeds did the skateboard repair use?"
     }
   ],
   "answered_clarifications": [
@@ -2258,8 +2494,11 @@
     "Embersafe competition date reference is Berkeley Big Ideas; official date lookup was attempted but blocked by network HTTP 403. Exact cycle/project dates remain unverified.",
     "Every tailored resume and job-search message should show alignment with the specific company's mission and goals through relevant supported experience (SRC15).",
     "All new or revised application writing should receive a humanizing and professional editing pass while preserving strong wording, specific evidence, factual scope, and company fit (SRC16).",
-    "Work authorization: the user-confirmed R002-E002 application event records \"F-1 student, will require sponsorship\" on 2026-10-23 (SRC17). Preserve that dated answer and do not re-ask for it; exact current permission, authorization/expiry dates, other legal eligibility questions and May 2027 status remain unconfirmed.",
-    "The Nov 19 internship brief (SRC18) records availability for 12 weeks full time outside term in the US and a Fall 2027 return to study. Mohammed confirmed Fall 2027 graduation on Nov 20 (SRC19)."
+    "Work authorization (SRC21, decided 2026-12-07): authorized to work in the US = Yes; requires sponsorship = No (CPT/OPT covers internships). Use for internship applications without re-asking; flag citizen-only, clearance, or export-control postings once. The 2026-10-23 R002-E002 answer \"F-1 student, will require sponsorship\" (SRC17) is the record of that earlier submission only.",
+    "The Nov 19 internship brief (SRC18) records availability for 12 weeks full time outside term in the US. Graduation is Expected December 2027 (SRC21; supersedes Fall 2027 in SRC19 and May 2027).",
+    "Mohammed confirmed on 2026-12-07 (SRC21): expected graduation is December 2027 everywhere (supersedes Fall 2027 and May 2027); AynX title is Founder everywhere.",
+    "Mohammed decided on 2026-12-07 (SRC21): authorized to work = Yes, sponsorship required = No (CPT/OPT covers internships); do not ask again for internship applications.",
+    "Mohammed confirmed on 2026-12-07 (SRC22) that the Ray-Ban Meta Gen 2 glasses project (Glasses Solver) works and that the five-agent internship-search pipeline exists; describe the pipeline as researching companies and contacts, verifying emails and drafting outreach with a human approval step."
   ],
   "tailoring_rules": [
     "This bank is the current source for future tailoring; do not re-import superseded claims from older resume drafts.",

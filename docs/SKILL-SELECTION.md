@@ -53,7 +53,7 @@ or revised application text; factual scope and company fit are rechecked afterwa
 ## The combination adapted to Mohammed
 
 1. **Ground the application.** Read the JD, factual bank, application state,
-   and existing packet. Account for expected May 2027 graduation; ask only
+   and existing packet. Account for expected December 2027 graduation; ask only
    missing questions that affect the draft.
 2. **Find one relevant contact and one fallback.** Apply Exa's role/company
    patterns with current team evidence. Save the exact found LinkedIn URL.

@@ -11,7 +11,7 @@ unconfirmed metrics, skills, customers, production deployment, seniority, or own
 
 - Mohammed Bukhari; +1 (415)-314-6640; H7@berkeley.edu.
 - linkedin.com/in/mo-bukhari/; mobuk.me.
-- UC Berkeley, B.S. Aerospace Engineering; GPA 3.5/4.0; June 2023--May 2027.
+- UC Berkeley, B.S. Aerospace Engineering; GPA 3.5/4.0; June 2023--December 2027.
 
 ## Experience
 
@@ -107,7 +107,7 @@ unconfirmed metrics, skills, customers, production deployment, seniority, or own
 
 ## Confirmed scope and evidence limits
 
-- Full-time preference confirmed in chat: after May 2027 graduation, open to earlier work.
+- Full-time preference confirmed in chat: after December 2027 graduation, open to earlier work.
 - Correct Planet posting (provided URL repeats EliseAI).
 - Supplied in chat: Retell Deployment Strategist and Founders Initiatives, AI Agents descriptions. User chose to skip the remaining-description request; finish these two targets and retain general base. Exact URL UUID-to-title mapping not confirmed.
 - Project usage, customer interviews/demos, technical integrations, and hiring/enrollment results, if any.

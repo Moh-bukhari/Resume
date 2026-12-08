@@ -124,7 +124,7 @@ def review_notes(job: dict) -> list[str]:
             "bank. AynX is the satellite collision-avoidance project; do not reuse these claims."
         )
     if "solo founder" in lowered:
-        notes.append("Imported 'solo founder' wording conflicts with the bank: Mohammed is AynX co-founder.")
+        notes.append("Imported 'solo founder' wording conflicts with the bank: Mohammed is AynX founder.")
     if "audit" in lowered or "claude code" in lowered:
         notes.append(
             "Imported SCET Claude Code/audit-pipeline claims are unsupported. Use the bank's "

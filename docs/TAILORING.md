@@ -49,7 +49,7 @@ the two supplied Retell descriptions; check the current posting for changes.
 | Experience order | Keep **Tamara first** unless the user explicitly changes that preference. Reorder the remaining entries for relevance while retaining their real dates and titles. |
 | Projects | Select the strongest two or three for this role. A shorter project section can make room for relevant professional work. Omitted projects remain in the bank. |
 | Skills and coursework | Prioritize confirmed tools and applicable coursework; remove irrelevant items before shrinking text. A tool in a job description is not evidence the candidate used it. |
-| Education placement | Keep expected May 2027 graduation visible. Education can move upward for student/engineering roles or downward when recent work better answers the job. |
+| Education placement | Keep expected December 2027 graduation visible. Education can move upward for student/engineering roles or downward when recent work better answers the job. |
 | Layout | Keep A4, 10pt body text, a single column, and pdfLaTeX compatibility. Shorten content before tightening spacing. |
 
 ## Starting selections by role

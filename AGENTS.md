@@ -100,9 +100,13 @@ workflows only with available access; copying skills does not install APIs.
   sourced role/company connection, one or two relevant bank facts, and one
   clear ask. Aim for 100–120 words, flexible up to 150; use the letter guide
   for other formats. Generic upstream length/subject rules are optional.
-- Expected graduation is Fall 2027. Full-time preference is after graduation,
-  open to earlier work. Do not infer exact availability, current residence,
-  citizenship, work authorization, or sponsorship needs.
+- Expected graduation is December 2027. Full-time preference is after graduation,
+  open to earlier work. Do not infer exact availability, current residence, or
+  citizenship. Work authorization and sponsorship (decided by Mohammed
+  2026-12-07): authorized to work in the US = Yes; requires sponsorship = No
+  (internships covered by CPT/OPT). Use these answers for internship
+  applications without asking again; earlier submitted applications keep the
+  answer recorded at the time.
 - Preserve titles/dates: Tamara internship June–August 2026 then consulting
   (exact consulting start unspecified); SCET internship/PM dates overlap.
 - Ask focused questions when useful; do not repeat answered clarifications.

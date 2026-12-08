@@ -62,7 +62,7 @@ repository popularity, not results for an individual skill.
 Use [Mohammed's combined workflow](skills/application-workflow/SKILL.md) for
 role-specific proof selection, recipient research, message timing, and drafting.
 Original sources, licenses, and pins are retained separately. It adapts the
-methods to your bank and May 2027 graduation, with examples for growth,
+methods to your bank and December 2027 graduation, with examples for growth,
 deployment, AI systems, and engineering roles.
 Exa/Apify/Firecrawl execution needs the relevant tool access;
 copying the skills does not configure an account or spend credits.

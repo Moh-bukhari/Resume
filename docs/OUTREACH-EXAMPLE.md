@@ -21,7 +21,7 @@ structure and Corey's writing/editing passes.
 Recipient to research: a recruiter for this function or a growth/sourcing leader,
 with current role evidence. Hiring authority and email are unknown here. Prior
 conversation history has not been queried. Timing matters because Mohammed
-expects to graduate in May 2027. The available JD does not establish whether
+expects to graduate in December 2027. The available JD does not establish whether
 this opening accepts that start date.
 
 ## Before applying: ask a real timing question
@@ -35,7 +35,7 @@ Mercor's Growth Associate role combines sourcing specialists with building lasti
 
 I used Sales Navigator to build targeted event-outreach funnels and organize personalized invitations through the COO's LinkedIn. Across summer channels, I added 500+ qualified early-career candidates to our warm pipeline. I also built the Greenhouse-integrated CRM our talent teams and leadership used to track candidate touchpoints and follow-ups.
 
-I graduate from Berkeley in May 2027 and am open to starting earlier. Could that timing work for your Growth Associate hiring?
+I graduate from Berkeley in December 2027 and am open to starting earlier. Could that timing work for your Growth Associate hiring?
 
 Mohammed
 https://mobuk.me
@@ -61,7 +61,7 @@ I applied for Mercor's Growth Associate role. Its focus on sourcing and maintain
 
 I ran Sales Navigator event-outreach funnels and built a Greenhouse-integrated CRM connecting our talent teams and leadership around candidate touchpoints and follow-ups. Across summer channels, I added 500+ qualified early-career candidates to a warm pipeline.
 
-I expect to graduate from Berkeley in May 2027 and am open to starting earlier. Could that timing fit this role?
+I expect to graduate from Berkeley in December 2027 and am open to starting earlier. Could that timing fit this role?
 
 Mohammed
 https://mobuk.me
